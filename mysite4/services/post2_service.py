@@ -40,7 +40,7 @@ class Post2Service:
             )
         
         # 레포지토리를 통해 객체 정보를 수정(더티 체크 대상)한다.
-        updated_post = post2_repository.update(db, post, data)
+        updated_post = post2_repository.update(db, post, data, current_user)
         
         # 최종 확정 및 갱신
         db.commit()

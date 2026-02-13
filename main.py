@@ -4,6 +4,7 @@ from mysite4.routers.auth_router import router as auth_router
 from mysite4.routers.user_router import router as user_router
 from mysite4.routers.post_router import router as post_router
 from mysite4.routers.post2_router import router as post2_router
+from mysite4.routers.async_post_router import router as async_post_router
 from mysite4.routers.tag_router import router as tag_router
 from mysite4.routers.test import router as test_router
 from nplusone.router import router as nplusone_router
@@ -26,3 +27,4 @@ app.include_router(test_router)
 app.include_router(nplusone_router)
 app.include_router(auth_router)
 app.include_router(user_router)
+app.include_router(async_post_router)
